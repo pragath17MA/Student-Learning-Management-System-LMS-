@@ -1,0 +1,13 @@
+com\lms\model\Course.class
+com\lms\listener\AppContextListener.class
+com\lms\dao\AssignmentDAO.class
+com\lms\controller\AssignmentServlet.class
+com\lms\controller\AuthServlet.class
+com\lms\controller\CourseServlet.class
+com\lms\dao\UserDAO.class
+com\lms\model\User.class
+com\lms\util\DatabaseInitializer.class
+com\lms\util\DBConnection.class
+com\lms\controller\StudentCourseServlet.class
+com\lms\dao\CourseDAO.class
+com\lms\model\Assignment.class
